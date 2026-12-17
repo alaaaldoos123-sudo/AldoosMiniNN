@@ -1,14 +1,22 @@
-# AldoosMiniNN
+# 🧠 AldoosMiniNN
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/Backend-NumPy-013243?logo=numpy&logoColor=white)
+![Status](https://img.shields.io/badge/Status-In%20Development-yellow)
 
 A lightweight, PyTorch-like deep learning library built from scratch using **NumPy** as the sole computational backend. Developed as part of the Neural Networks Lab (4th Year, Informatics Engineering - AI Specialization, Damascus University).
 
-## Overview
+---
+
+## 📌 Overview
 
 **AldoosMiniNN** moves away from static, layer-based sequential architectures toward a **Dynamic Computational Graph (Define-by-Run)** paradigm. Every tensor tracks its computational history, enabling automatic differentiation (`autograd`) and support for complex topologies such as **RNN**, **LSTM**, and **CNN/VGG**.
 
-## Key Features & Roadmap
+---
 
-- [x] **Project Structure & Setup**
+## 🗺️ Roadmap & Features
+
+- [x] **Project Structure & Git Setup**
 - [ ] **Phase 1: Core Autograd Engine**
   - `Tensor` wrapper over NumPy arrays with gradient accumulation
   - `Function` base class with forward/backward passes and `weakref` cycle prevention
@@ -25,7 +33,9 @@ A lightweight, PyTorch-like deep learning library built from scratch using **Num
 - [ ] **Phase 4: Data Utilities**
   - `Dataset`, `TensorDataset`, and `DataLoader` (batching, shuffling, `drop_last`)
 
-## Repository Structure
+---
+
+## 📁 Repository Structure
 
 ```text
 AldoosMiniNN/
@@ -37,8 +47,13 @@ AldoosMiniNN/
 ├── tests/             # Unit tests and gradient checks
 ├── examples/          # Training examples
 └── README.md
-Quick Start (Target API)
-Python
+```
+
+---
+
+## 🚀 Quick Start (Target API)
+
+```python
 from aldoos_mininn.autograd import Tensor
 from aldoos_mininn.nn import Sequential, Linear, ReLU, MSELoss
 from aldoos_mininn.optim import SGD
@@ -59,10 +74,17 @@ loss = criterion(y_pred, y_true)
 optimizer.zero_grad()
 loss.backward()
 optimizer.step()
-Requirements
-Python 3.10+
+```
 
-NumPy
+---
 
-Author
-Alaa Aldoos
+## ⚙️ Requirements
+
+- **Python** 3.10+
+- **NumPy**
+
+---
+
+## 👤 Author
+
+**Alaa Aldoos**
